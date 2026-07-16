@@ -1,295 +1,328 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Website</title>
-    <style>
-        *{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;
-}
-html, body{
-    height: 100%;
-}
-.navbar{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 10px;
-    background-color: #000000;
-}
-.navbar h1{
-    color: #fff;
-    font-size: 1.5rem;
-}
-.nav-links{
-    display: flex;
-    list-style: none;
-    margin: 5px;
-}
-.nav-links li{
-    margin: 0 10px;
-}
-.nav-links a{
-    text-decoration: none;
-    color: #fff;
-    font-size: 0.9rem;
-    margin: 0;
-}
-
-.hero{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 80vh;
-    background-color: #f4f4f4;
-}
-.hero h2{
-    font-size: 2rem;
-    color: #333;
-}
-.hero p{
-    font-size: 1rem;
-    color: #666;
-    width: 80%;
-    margin: 20px auto;
-    text-align: center;
-    line-height: 1.6;
-}
-.button {
-    padding: 10px 20px;
-    font-size: 1rem;
-    background-color: #000000;
-    color: #fff;
-    border: none;
-    cursor: pointer;
-    border-radius: 50px;
-}
-.button {
-    text-decoration: none;
-    color: #fff;
-}
-
-.button:hover{
-    background-color: #333;
-}
-.hero img{
-    max-width: 100%;
-    height: auto;
-}
-.hero .content{
-    text-align: center;
-}
-
-.about{
-    padding: 40px 20px;
-    text-align: center;
-}
-.about h2{
-    font-size: 1.5rem;
-    color: #333;
-    margin-bottom: 10px;
-}
-
-.about p{
-    font-size: 0.9rem;
-    color: #666;
-    line-height: 1.6;
-    width: 80%;
-    margin: 0 auto;
-}
-
-.features{
-    padding: 40px 20px;
-    text-align: center;
-}
-.features table {
-    width: 100%;
-    border-collapse: collapse;
-    margin-top: 20px;
-}
-
-.features th,
-.features td {
-    border: 1px solid #ddd;
-    padding: 12px;
-    text-align: left;
-}
-
-.features th {
-    background-color: #000000;
-    color: #fff;
-}
-
-.features tbody tr:nth-child(even) {
-    background-color: #f5f5f5;
-}
-
-.features tbody tr:hover {
-    background-color: #eef5ff;
-}
-.features-table {
-    width: 80%;
-    border-collapse: collapse;
-    margin-top: 20px;
-}
-.features-table thead, .features-table th , .features-table td{
-    border: 1px solid #000000;
-    padding: 12px;
-    text-align: left;
-}
-.headings{
-    font-weight: bold;
-    color: #000000;
-}
-
-.sidebar{
-    padding: 20px;
-    background-color: #f4f4f4;
-}
-.sidebar h2{
-    font-size: 1.2rem;
-    text-align: center;
-    color: #000000;
-    margin-bottom: 10px;
-}
-
-.about p, .sidebar p{
-    font-size: 0.9rem;
-    text-align: center;
-    color: #666;
-    margin: 0 auto;
-    width: 80%;
-}
-
-.contact{
-    padding: 40px 20px;
-}
-.contact h2{
-    font-size: 1.5rem;
-    color: #333;
-    margin-bottom: 10px;
-    text-align: center;
-}
-.contact p{
-    font-size: 0.9rem;
-    color: #666;
-    line-height: 1.6;
-    margin: 0 auto;
-    text-align: center;
-    align-items: center;
-    justify-content: center;
-}
-.contact a{
-    text-decoration: none;
-    color: #000;
-}
-.contact a:hover{
-    text-decoration: underline;
-}
-.contact p{
-    margin: 10px 0;
-}
-
-.footer{
-    padding: 20px;
-    text-align: center;
-    background-color: #000;
-    color: #fff;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-    </style>
+    <title>Danyal Khattak</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100..900;1,100..900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
 </head>
-
 <body>
 
-    <header>
+    <!------------------------------  Navigation Bar ---------------------------------->
+
         <nav class="navbar">
-            <h1>My Website</h1>
+            <a href="#" class="logo">
+                <img src="assets/logo.png" alt="Logo" class="logo">
+            </a>
             <ul class="nav-links">
                 <li><a href="#about">About</a></li>
-                <li><a href="#features">Features</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
-    </header>
 
-    <main>
-        <section id="hero" class="hero">
-            <div class="content">
-                <h2>Build Better Websites</h2>
+     <!------------------------------------  Hero -------------------------------------->
 
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. A soluta dolores dolorem veritatis voluptate excepturi numquam similique ipsa, pariatur, quasi labore minima assumenda! Ut amet, voluptate fugiat temporibus corporis atque!
+    <section id="about">
+        <div class="about-content">
+            <p class="availability"><span class="line"></span> Available for opportunities</p>
+            <h1>
+                DANYAL <span>KHATTAK</span>
+            </h1>
+            <p class="about-description">
+                Web developer obsessed with clean interfaces and performant code.
+                I build full-stack applications that are fast, accessible, and enjoyable to use.
             </p>
-
-                <a href="#contact" class="button">Get Started</a>
+            <div class="about-stats">
+                <div class="stat">
+                    <h2>12+</h2>
+                    <p>Projects Built</p>
+                </div>
+                <div class="stat">
+                    <h2>20+</h2>
+                    <p>Technologies</p>
+                </div>
+                <div class="stat">
+                    <h2>14</h2>
+                    <p>Months of Experience</p>
+                </div>
             </div>
-        </section>
+            <div class="about-buttons">
+                <a href="#projects">
+                    <button class="btn1">View Work</button>
+                </a>
+                <a href="#contact">
+                    <button class="btn2">Contact Me</button>
+                </a>
+            </div>
+        </div>
+        <div class="about-image">
+            <div class="solid-circle"></div>
+            <img src="assets/hero.jpg" alt="Portrait" class="about-img">
+        </div>
+    </section>
 
-        <section id="about" class="about">
-            <h2>About</h2>
+    <!------------------------------------  Skills -------------------------------------->
 
+    <section id="skills">
+        <div class="section-title">
+        <span class="section-number">01</span>
+        <span class="section-line"></span>
+        <h2>SKILLS</h2>
+        </div>
+
+     <div class="skills-container">
+
+        <div class="skill-column">
+            <h3>FRONTEND</h3>
+
+            <div class="skill-tags">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>React</span>
+                <span>Tailwind CSS</span>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="skill-column">
+            <h3>BACKEND</h3>
+
+            <div class="skill-tags">
+                <span>Node.js</span>
+                <span>Express</span>
+                <span>Convex</span>
+                <span>Firebase</span>
+                <span>Supabase</span>
+                <span>REST API</span>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="skill-column">
+            <h3>TOOLS</h3>
+
+            <div class="skill-tags">
+                <span>Git</span>
+                <span>GitHub</span>
+                <span>VS Code</span>
+                <span>Figma</span>
+                <span>Vercel</span>
+                <span>Netlify</span>
+            </div>
+        </div>
+
+    </div>
+        
+    </section>
+
+
+<!------------------------------------  Projects -------------------------------------->
+
+<section id="projects">
+    <div class="section-title">
+        <span class="section-number">02</span>
+        <span class="section-line"></span>
+        <h2>PROJECTS</h2>
+    </div>
+
+    <div class="projects-grid">
+
+        <article class="project-card">
+            <h3>TaskFlow — Project Management App</h3>
+            <a href="https://example.com" target="_blank" class="visit-project">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
             <p>
-                 Lorem ipsum dolor sit amet consectetur adipisicing elit. A soluta dolores dolorem veritatis voluptate excepturi numquam similique ipsa, pariatur, quasi labore minima assumenda! Ut amet, voluptate fugiat temporibus corporis atque!
-                lorem ipsum dolor sit amet consectetur adipisicing elit. A soluta dolores dolorem veritatis voluptate excepturi numquam similique ipsa, pariatur, quasi labore minima assumenda! Ut amet, voluptate fugiat temporibus corporis atque!
+                A full-stack Kanban board with drag-and-drop,
+                real-time updates, and team collaboration.
             </p>
-        </section>
 
-        <section id="features" class="features">
-    <h2>Features</h2>
+            <div class="tech-stack">
+                <span>React</span>
+                <span>Node.js</span>
+                <span>PostgreSQL</span>
+                <span>Socket.io</span>
+            </div>
 
-    <table class="features-table">
-        <thead>
-            <tr>
-                <th>Feature</th>
-                <th>Description</th>
-            </tr>
-        </thead>
+            <span class="year">2024</span>
+        </article>
 
-        <tbody>
-            <tr>
-                <td class="headings">Lorem ipsum</td>
-                <td>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur rerum voluptatum tempore et odio quia dicta atque rem fuga consequuntur!</td>
-            </tr>
+        <article class="project-card">
+            <h3>TaskFlow — Project Management App</h3>
+            <a href="https://example.com" target="_blank" class="visit-project">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+            <p>
+                A full-stack Kanban board with drag-and-drop,
+                real-time updates, and team collaboration.
+            </p>
 
-            <tr>
-                <td class="headings">Lorem ipsum</td>
-                <td>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Neque iste dolorem, pariatur aliquid iusto nostrum ab porro eligendi eveniet </td>
-            </tr>
+            <div class="tech-stack">
+                <span>React</span>
+                <span>Node.js</span>
+                <span>PostgreSQL</span>
+                <span>Socket.io</span>
+            </div>
 
-            <tr>
-                <td class="headings">Lorem ipsum</td>
-                <td>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Temporibus, delectus? Eum commodi, beatae deleniti amet et at accusamus rerum ips</td>
-            </tr>
-        </tbody>
-    </table>
+            <span class="year">2024</span>
+        </article>
+
+        <article class="project-card">
+            <h3>TaskFlow — Project Management App</h3>
+            <a href="https://example.com" target="_blank" class="visit-project">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+            <p>
+                A full-stack Kanban board with drag-and-drop,
+                real-time updates, and team collaboration.
+            </p>
+
+            <div class="tech-stack">
+                <span>React</span>
+                <span>Node.js</span>
+                <span>PostgreSQL</span>
+                <span>Socket.io</span>
+            </div>
+
+            <span class="year">2024</span>
+        </article>
+
+        <article class="project-card">
+            <h3>TaskFlow — Project Management App</h3>
+            <a href="https://example.com" target="_blank" class="visit-project">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+            <p>
+                A full-stack Kanban board with drag-and-drop,
+                real-time updates, and team collaboration.
+            </p>
+
+            <div class="tech-stack">
+                <span>React</span>
+                <span>Node.js</span>
+                <span>PostgreSQL</span>
+                <span>Socket.io</span>
+            </div>
+
+            <span class="year">2024</span>
+        </article>
+
+    </div>
+
 </section>
 
-        <aside class="sidebar">
-            <h2>Did You Know?</h2>
+<!------------------------------------  Education -------------------------------------->
+<section id="education">
+
+    <div class="section-title">
+        <span class="section-number">03</span>
+        <div class="section-line"></div>
+        <h2>EDUCATION</h2>
+    </div>
+
+    <div class="education-list">
+
+        <div class="education-item">
+
+            <div class="education-left">
+                <span class="education-year">2024 — Present</span>
+                <p class="education-school">Ibadat International University, Islamabad</p>
+            </div>
+
+            <div class="education-right">
+                <h3>Bachelor of Science — Computer Science</h3>
+
+                <p>
+                    Relevant coursework: Data Structures, Algorithms,
+                    Web Engineering, Database Systems,
+                    Operating Systems, Software Engineering,
+                    Human Computer Interaction.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="education-item">
+
+            <div class="education-left">
+                <span class="education-year">2021 — 2023</span>
+                <p class="education-school">KRL Model College</p>
+            </div>
+
+            <div class="education-right">
+                <h3>Intermediate — ICS (Physics)</h3>
+
+                <p>
+                    Studied Computer Science, Mathematics and Physics.
+                    Built a strong foundation in programming and problem solving.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!------------------------------------  Contact -------------------------------------->
+<section id="contact">
+    <div class="section-title">
+        <span class="section-number">03</span>
+        <div class="section-line"></div>
+        <h2>CONTACT</h2>
+    </div>
+    <div class="contact-container">
+        <div class="contact-left">
+            <h3>
+                LET'S BUILD<br>
+                SOMETHING<br>
+                TOGETHER.
+            </h3>
             <p>
-                lorem ipsum dolor sit amet consectetur adipisicing elit. A soluta dolores dolorem veritatis voluptate excepturi numquam similique ipsa, pariatur, quasi labore minima assumenda! Ut amet, voluptate fugiat temporibus corporis atque! lorem ipsum dolor sit amet consectetur adipisicing elit. A soluta dolores dolorem veritatis voluptate excepturi numquam similique ipsa, pariatur, quasi labore minima assumenda! Ut amet, voluptate fugiat temporibus corporis atque!
+                I'm open to internships, freelance projects, and full-time
+                roles. Drop me a message and I'll get back within 24 hours.
             </p>
-        </aside>
+            <div class="contact-links">
+                <a href="mailto:Danyalkhattak739@gmail.com">
+                    <i class="fa-regular fa-envelope"></i>
+                    Danyalkhattak739@gmail.com
+                </a>
+                <a href="https://github.com/DanyalKhattak" target="_blank">
+                    <i class="fa-brands fa-github"></i>
+                    github.com/DanyalKhattak
+                </a>
+                <a href="https://linkedin.com/in/dannyk739" target="_blank">
+                    <i class="fa-brands fa-linkedin"></i>
+                    linkedin.com/in/dannyk739
+                </a>
+            </div>
+        </div>
+        <form class="contact-form">
+            <label>Name</label>
+            <input type="text" placeholder="Your full name">
+            <label>Email</label>
+            <input type="email" placeholder="Danyalkhattak739@gmail.com">
+            <label>Message</label>
+            <textarea placeholder="Tell me about the project or opportunity..."></textarea>
+            <button type="submit">SEND MESSAGE</button>
+        </form>
+    </div>
+</section>
 
-    <section id="contact" class="contact">
-        <h2>Contact</h2>
-        <p>Email: <a href="mailto:Danyalkhattak739@gmail.com">Danyalkhattak739@gmail.com</a></p>
-        <p>Phone: <a href="tel:+1234567890">+1 (234) 567-890</a></p>
-        <p>Address: 123 Main Street, City, State 123456</p>
-    </main> 
+<!------------------------------------  Go to Top -------------------------------------->
 
-    <footer id="contact" class="footer">
-        <p>&copy; 2026 My Website. All rights reserved.</p>
-    </footer>
-
+<a href="#about" id="scrollTopBtn">
+    <i class="fa-solid fa-arrow-up"></i>
+</a>
+<script src="index.js"></script>
 </body>
-
 </html>
