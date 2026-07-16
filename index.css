@@ -7,10 +7,12 @@
 
 html, body{
     scroll-behavior: smooth;
+    background: var(--bg);
+    color: var(--text);
 }
     /*------------------- CSS Variables for colors and gradients -------------*/
 :root {
-    --accent: #C8FF50;
+    --accent: #f70000;
     --accent-hover: #B8F22E;
     --accent-glow: rgba(200, 255, 61, 0.18);
 
@@ -24,7 +26,7 @@ html, body{
     --text-secondary: #B7B7C2;
     --text-muted: #7A7A89;
 
-    --white: #FFFFFF;
+    --white: #faf2f2;
     --black: #000000;
 
     --success: #C8FF3D;
@@ -447,7 +449,7 @@ html, body{
     line-height:1.8;
     max-width:760px;
 }
-/* ------------------------------- Education ---------------------------------*/
+/* ------------------------------- Contact ---------------------------------*/
 #contact {
     padding: 100px 3%;
     background-color: var(--bg);
